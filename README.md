@@ -14,5 +14,6 @@ Electronics and Communication Engineering (ECE) student at the **National Instit
 ## 📌 Featured Projects
 * **[Digital Step Counter (00–99)](https://github.com/bandlamudirithwik/digital-step-counter):** Hardware-based step counter built using a piezoelectric sensor and cascaded CD4026B decade counters.
 - [CLI Expense & Budget Tracker](https://github.com/bandlamudirithwik/expense-tracker-cli): Python command-line personal finance tool with local JSON persistence, category spending analytics, and monthly budget alerts.
+- [Temperature-Controlled Two-Level Fan System](https://github.com/bandlamudirithwik/temperature-controlled-fan): Automated dual-threshold analog thermal cooling circuit using a 10 kΩ NTC thermistor, LM358 dual op-amp, and IRF540N power MOSFETs.
 ## 📫 Connect With Me
 * **GitHub:** [@bandlamudirithwik](https://github.com/bandlamudirithwik)
